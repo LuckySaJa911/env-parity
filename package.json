@@ -1,0 +1,34 @@
+{
+  "name": "env-parity",
+  "version": "0.1.0",
+  "description": "Compare a .env file against .env.example and report drift, without printing secrets.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "env-parity": "./bin/env-parity.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "dotenv",
+    "env",
+    "environment",
+    "config",
+    "cli",
+    "ci"
+  ]
+}
